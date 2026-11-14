@@ -34,13 +34,17 @@
       };
 
       signing = {
-        # behavior = "own";
+        behavior = "drop";
         backend = "gpg";
       };
 
-      git = {
-        sign-on-push = true;
+      revsets = {
+        git-sign-on-push = "~signed() & mine()";
       };
+
+      # git = {
+      #   sign-on-push = true;
+      # };
 
       fsmonitor.backend = "watchman";
     };
