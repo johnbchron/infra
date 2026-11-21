@@ -23,7 +23,7 @@
     comma nix-tree
 
     # networking
-    nmap inetutils
+    nmap zenmap inetutils
 
     # other utilities
     tio # serial device tool
@@ -35,7 +35,7 @@
     typer # typing test
     fastfetch # rip neofetch :(
     spotify-player
-  ] ++ (pkgs.lib.optionals (!pkgs.stdenv.hostPlatform.isDarwin) [
+  ] ++ (pkgs.lib.optionals (pkgs.stdenv.hostPlatform.isLinux) [
     pass gnome-keyring
 
     cfspeedtest
