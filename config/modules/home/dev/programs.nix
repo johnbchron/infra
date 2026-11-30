@@ -1,7 +1,7 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     # basic shell utils
-    just file fzf git
+    just file fzf git moor
 
     # vcs
     gitoxide
