@@ -241,11 +241,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1790703123,
-        "narHash": "sha256-/+AzCSW05xo4MuXIje6so6qhnGZHZ524GeG2ylcUFvc=",
+        "lastModified": 1796680781,
+        "narHash": "sha256-aorPajw5c86QIRqjOaW60/45QLieSb7amRDL5JnriGQ=",
         "owner": "johnbchron",
         "repo": "jj-watch",
-        "rev": "287195222fd5bb2d1ca42a4629c5843cc3c5bf3c",
+        "rev": "56b6539040f5c86f2c31dcc62cc809e19361ecd0",
         "type": "github"
       },
       "original": {
