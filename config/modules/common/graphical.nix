@@ -39,16 +39,15 @@ in {
 
       # for OS font
       roboto
-      # for various things
-      inter
-      # oswald
-
-      ibm-plex
-
       noto-fonts-cjk-sans
       noto-fonts-cjk-serif
 
+      # for various things
+      inter
+
       # for obsidian body copy
+      roboto-slab
+      ibm-plex
       ia-writer-quattro ia-writer-duospace
     ] ++ (lib.optionals pkgs.stdenv.hostPlatform.isDarwin (with pkgs; [
       noto-fonts
