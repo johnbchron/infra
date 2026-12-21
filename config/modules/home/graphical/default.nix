@@ -7,7 +7,7 @@ in {
 
   config = lib.mkIf cfg.enable {
     home.packages = with pkgs; [
-      floorp-bin
+      # floorp-bin
 
       dendrite # task management
       papercut-client
